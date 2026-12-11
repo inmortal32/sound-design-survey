@@ -119,61 +119,61 @@ const CONFIG = {
     {
       id: "REC_01",
       label: "音源ペア 1",
-      originalSrc: "audio/generation/Prompt1A.wav",
+      originalSrc: "audio/reconstruction/Prompt1A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt1A_reconstruction.wav"
     },
     {
       id: "REC_02",
       label: "音源ペア 2",
-      originalSrc: "audio/generation/Prompt2A.wav",
+      originalSrc: "audio/reconstruction/Prompt2A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt2A_reconstruction.wav"
     },
     {
       id: "REC_03",
       label: "音源ペア 3",
-      originalSrc: "audio/generation/Prompt3A.wav",
+      originalSrc: "audio/reconstruction/Prompt3A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt3A_reconstruction.wav"
     },
     {
       id: "REC_04",
       label: "音源ペア 4",
-      originalSrc: "audio/generation/Prompt4A.wav",
+      originalSrc: "audio/reconstruction/Prompt4A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt4A_reconstruction.wav"
     },
     {
       id: "REC_05",
       label: "音源ペア 5",
-      originalSrc: "audio/generation/Prompt5A.wav",
+      originalSrc: "audio/reconstruction/Prompt5A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt5A_reconstruction.wav"
     },
     {
       id: "REC_06",
       label: "音源ペア 6",
-      originalSrc: "audio/generation/Prompt6A.wav",
+      originalSrc: "audio/reconstruction/Prompt6A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt6A_reconstruction.wav"
     },
     {
       id: "REC_07",
       label: "音源ペア 7",
-      originalSrc: "audio/generation/Prompt7A.wav",
+      originalSrc: "audio/reconstruction/Prompt7A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt7A_reconstruction.wav"
     },
     {
       id: "REC_08",
       label: "音源ペア 8",
-      originalSrc: "audio/generation/Prompt8A.wav",
+      originalSrc: "audio/reconstruction/Prompt8A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt8A_reconstruction.wav"
     },
     {
       id: "REC_09",
       label: "音源ペア 9",
-      originalSrc: "audio/generation/Prompt9A.wav",
+      originalSrc: "audio/reconstruction/Prompt9A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt9A_reconstruction.wav"
     },
     {
       id: "REC_10",
       label: "音源ペア 10",
-      originalSrc: "audio/generation/Prompt10A.wav",
+      originalSrc: "audio/reconstruction/Prompt10A.wav",
       reconstructedSrc: "audio/reconstruction/Prompt10A_reconstruction.wav"
     }
   ]
