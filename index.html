@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI生成音と再現音の評価アンケート">
+  <title>サウンドデザイン評価アンケート</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">RESEARCH QUESTIONNAIRE</p>
+      <h1>サウンドデザイン評価アンケート</h1>
+      <p class="lead">音源を聴き、各項目について評価してください。</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel intro-panel" aria-labelledby="intro-title">
+      <h2 id="intro-title">回答にあたって</h2>
+      <p>このアンケートでは、AIによる生成音と、元音源を解析・再現した音を評価します。音源は必要に応じて何度でも再生できます。できるだけ同じ音量・再生環境でお聴きください。</p>
+      <div class="notice">
+        <strong>評価尺度</strong>
+        <span>1：全くそう思わない　／　2：あまりそう思わない　／　3：どちらともいえない　／　4：ややそう思う　／　5：非常にそう思う</span>
+      </div>
+      <label class="field-label" for="participantId">参加者ID <span class="required">必須</span></label>
+      <input id="participantId" name="participantId" type="text" maxlength="40" autocomplete="off" placeholder="例：P001" required>
+      <label class="consent-row">
+        <input id="consent" type="checkbox">
+        <span>研究内容と回答データの取り扱いについて説明を受け、参加に同意します。</span>
+      </label>
+    </section>
+
+    <section class="section-heading">
+      <p class="section-number">PART 1</p>
+      <h2>生成音の評価</h2>
+      <p>それぞれのプロンプトについて、生成された3候補を聴き、最もよかった候補とその評価、使えると思う音の数を回答してください。</p>
+    </section>
+    <section id="generationList" class="cards" aria-live="polite"></section>
+    <section class="section-heading">
+      <p class="section-number">PART 2</p>
+      <h2>再現音の評価</h2>
+      <p>元音源と再現音を聴き比べ、再現音が元音源の特徴をどの程度再現できているか評価してください。</p>
+      <p class="help">評価する音源ペアの数は、script.jsの設定から後から変更できます。</p>
+    </section>
+    <section id="reconstructionList" class="cards" aria-live="polite"></section>
+
+    <section class="panel final-panel">
+      <h2>全体について</h2>
+      <label class="field-label" for="overallComment">気づいた点・違和感・その他の意見（任意）</label>
+      <textarea id="overallComment" rows="4" maxlength="2000" placeholder="自由にご記入ください"></textarea>
+      <div class="submit-area">
+        <p id="formMessage" class="form-message" role="status" aria-live="polite">必須項目を入力すると送信できます。</p>
+        <button id="submitButton" class="primary-button" type="button">回答を送信する</button>
+      </div>
+      <p class="privacy-note">回答は研究用データとして保存されます。氏名やメールアドレスなど、個人を特定する情報は入力しないでください。</p>
+    </section>
+    <footer class="footer">サウンドデザイン研究アンケート</footer>
+  </main>
+</body>
+</html>
