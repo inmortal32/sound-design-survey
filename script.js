@@ -4,7 +4,7 @@
  */
 const CONFIG = {
   // Apps Scriptをウェブアプリとしてデプロイした後、そのURLを設定します。
-  appsScriptUrl: "https://script.google.com/macros/s/AKfycbwuhxUFM9Bt14G15RJzimQekDBTdVRWkki5MotoNVYRTKcpvLomQoS__TI4X42_OCRAZA/exec",
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycbz9ULWN_t5vI6ZxwU4k27504npjMijiZ2Z1CLjx3qGAI4fmimfo3erPhoquqDHCvjff9w/exec",
 
   // Part 1：プロンプトごとに3候補を評価します。
   // プロンプトや音源ファイルを変更するときは、基本的にここを編集してください。
